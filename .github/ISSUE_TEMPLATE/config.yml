@@ -2,5 +2,5 @@
 blank_issues_enabled: false
 contact_links:
   - name: Falla de seguridad
-    url: https://github.com/paulina-rc/pr-dev-web-template/security/advisories/new
+    url: https://github.com/paulina-rc/hilo/security/advisories/new
     about: Reporte privado. No abra un issue público.

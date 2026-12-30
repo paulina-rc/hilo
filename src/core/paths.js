@@ -3,7 +3,7 @@
 
 const BASE = import.meta.env.BASE_URL;
 
-/** Arma una URL interna: url('app/ingresar.html') → '/mi-repo/app/ingresar.html'. */
+/** Arma una URL interna: url('dinero.html') → '/hilo/dinero.html'. */
 export function url(path = '') {
   return BASE + path.replace(/^\/+/, '');
 }
@@ -11,4 +11,7 @@ export function url(path = '') {
 // Páginas del sistema en un solo lugar. Agregar aquí cada página nueva.
 export const PAGES = {
   home: url(''),
+  money: url('dinero.html'),
+  calendar: url('calendario.html'),
+  projects: url('proyectos.html'),
 };

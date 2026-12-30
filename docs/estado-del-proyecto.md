@@ -1,50 +1,25 @@
-# Estado del proyecto: [nombre]
+# Estado del proyecto: Hilo
 
-Última actualización: AAAA-MM-DD. **Leer primero al retomar el trabajo (también en un chat nuevo con Claude).**
+Última actualización: 2026-12-30. **Leer primero al retomar el trabajo.**
 
-## 0. Forma de trabajo
+## Dónde quedamos
 
-- Quién hace commits y push: [la autora; Claude nunca].
-- Herramientas: [VS Code, Claude Code, terminal].
-- Ciclo de cada elemento: prompt → Claude Code edita y reporta → revisión y prueba → commit.
+**Paso actual:** 0, la base (rama `feat/base`).
+**Siguiente:** paso 1, tablas, reglas de acceso y pantalla Entrar (rama `feat/auth-and-data`).
 
-## 1. Dónde quedamos
+## Pasos
 
-**Paso actual:** [nombre del paso, rama `feat/…`].
-**Siguiente:** [lista corta].
+| Paso | Rama                    | Estado    |
+| ---- | ----------------------- | --------- |
+| 0    | `feat/base`             | En curso  |
+| 1    | `feat/auth-and-data`    | Pendiente |
+| 2    | `feat/money`            | Pendiente |
+| 3    | `feat/calendar`         | Pendiente |
+| 4    | `feat/projects`         | Pendiente |
+| 5    | `feat/projects-history` | Pendiente |
+| 6    | `feat/google-calendar`  | Pendiente |
 
-## 2. Decisiones tomadas
+## Por decidir
 
-### AAAA-MM-DD
-
-- [Decisión y por qué. Si es de arquitectura, enlace a su ADR.]
-
-## 3. Base de datos
-
-| Archivo         | Qué hace | ¿Se corrió? |
-| --------------- | -------- | ----------- |
-| `01_schema.sql` |          |             |
-
-## 4. Cuentas (sin contraseñas)
-
-| Correo | Rol   | Uso                 |
-| ------ | ----- | ------------------- |
-|        | admin | Cuenta real         |
-|        | [rol] | Pruebas de permisos |
-
-## 5. Pasos
-
-### Paso N · [Nombre] ([estado])
-
-| #   | Elemento | Commit    | Estado |
-| --- | -------- | --------- | ------ |
-| 1   |          | `feat: …` |        |
-
-## 6. Pendientes y marcadores
-
-- `[POR CONFIRMAR: …]`
-- `[POR DECIDIR: …]`
-
-## 7. Problemas resueltos (para no repetirlos)
-
-- **[Síntoma]:** [causa] → [solución].
+- `[POR DECIDIR: sobres definitivos]`. Se necesita para el paso 2.
+- `[POR DECIDIR: pagos recurrentes reales y sus días]`. Se necesita para el paso 3. Se cargan en la base, no aquí.

@@ -2,21 +2,29 @@
 <html lang="es">
   <head>
     <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <!-- Quitar noindex solo si el sitio es público (y cambiar public/robots.txt). -->
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <!-- Panel privado: ningún buscador lo indexa. -->
     <meta name="robots" content="noindex" />
-    <meta name="description" content="[Una línea: qué es el sitio]" />
-    <title>[Nombre del sitio]</title>
+    <meta name="theme-color" content="#e4daf3" />
+    <title>Hilo</title>
     <link rel="icon" href="/favicon.ico" sizes="32x32" />
     <link rel="icon" href="/icon.svg" type="image/svg+xml" />
     <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    <link rel="manifest" href="/manifest.webmanifest" />
+    <meta name="apple-mobile-web-app-title" content="Hilo" />
+    <script src="/theme-init.js"></script>
     <link rel="stylesheet" href="/src/css/base.css" />
     <script type="module" src="/src/pages/home.js"></script>
   </head>
-  <body>
-    <main id="main">
-      <h1>[Nombre del sitio]</h1>
-      <p>[Página de inicio. Reemplazar este contenido.]</p>
-    </main>
+  <body data-page="home">
+    <div class="app">
+      <main id="main" class="content">
+        <div class="topbar"><h1>Inicio</h1></div>
+        <section class="panel">
+          <h2>Anotar dinero</h2>
+          <p>Todavía no se guarda nada. Primero va el inicio de sesión.</p>
+        </section>
+      </main>
+    </div>
   </body>
 </html>

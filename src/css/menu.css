@@ -1,0 +1,138 @@
+/* Un solo menú: barra de íconos abajo en el celular, columna a la izquierda en la laptop. */
+.menu {
+  position: fixed;
+  z-index: 1;
+  right: var(--space-2);
+  bottom: calc(var(--space-2) + env(safe-area-inset-bottom));
+  left: var(--space-2);
+  padding: 0 var(--space-1);
+  border-radius: 32px;
+  background: var(--glass-1);
+  box-shadow: var(--glass-1-shadow);
+  -webkit-backdrop-filter: blur(24px) saturate(1.4);
+  backdrop-filter: blur(24px) saturate(1.4);
+
+  /* En el cambio de página el menú se queda quieto. */
+  view-transition-name: menu;
+}
+
+.menu-greeting {
+  display: none;
+}
+
+.menu ul {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.menu a {
+  display: flex;
+  justify-content: center;
+  padding: var(--space-1) 0;
+  color: var(--ink-soft);
+  font-weight: 400;
+}
+
+.menu-icon {
+  display: inline-flex;
+  padding: 9px var(--space-3);
+  border-radius: var(--radius-lg);
+}
+
+.menu-icon svg {
+  width: 22px;
+  height: 22px;
+}
+
+.menu a[aria-current='page'] .menu-icon {
+  background: var(--coral);
+  color: var(--on-coral);
+}
+
+@media (max-width: 799px) {
+  /* El nombre no se ve, pero el lector de pantalla sí lo dice. */
+  .menu-label {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+  }
+}
+
+@media (min-width: 800px) {
+  .menu {
+    position: sticky;
+    top: var(--space-3);
+    right: auto;
+    bottom: auto;
+    left: auto;
+    height: calc(100vh - 48px);
+    margin: var(--space-3) 0 var(--space-3) var(--space-3);
+    padding: var(--space-3) var(--space-2);
+    border-radius: var(--radius-lg);
+    overflow-y: auto;
+  }
+
+  .menu-greeting {
+    display: block;
+    margin-bottom: var(--space-3);
+    padding: 0 var(--space-1);
+  }
+
+  .menu-greeting strong {
+    display: block;
+    font-size: var(--text-xl);
+    line-height: 32px;
+    letter-spacing: -0.02em;
+  }
+
+  .menu-greeting svg {
+    display: block;
+    width: 100%;
+    margin-top: var(--space-2);
+  }
+
+  .menu ul {
+    grid-template-columns: 1fr;
+    gap: var(--space-1);
+  }
+
+  .menu a {
+    justify-content: flex-start;
+    align-items: center;
+    gap: var(--space-2);
+    padding: var(--space-1);
+    border-radius: var(--radius-md);
+  }
+
+  .menu a:hover {
+    color: var(--ink);
+  }
+
+  .menu a[aria-current='page'] {
+    background: var(--glass-3);
+    box-shadow: var(--glass-3-shadow);
+    color: var(--ink);
+    font-weight: 600;
+  }
+
+  .menu-icon {
+    padding: var(--space-1);
+    border-radius: var(--radius-sm);
+    background: var(--glass-2);
+    box-shadow: var(--glass-2-shadow);
+  }
+
+  .menu-icon svg {
+    width: 20px;
+    height: 20px;
+  }
+
+  .menu a[aria-current='page'] .menu-icon {
+    box-shadow: none;
+  }
+}

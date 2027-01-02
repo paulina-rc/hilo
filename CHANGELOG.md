@@ -7,27 +7,7 @@ Formato basado en [Keep a Changelog](https://keepachangelog.com/es-ES/1.1.0/); v
 
 ### Agregado
 
--
-
-### Cambiado
-
--
-
-### Corregido
-
--
-
-### Seguridad
-
--
-
-<!--
-Plantilla para cada versión:
-
-## [0.1.0] - AAAA-MM-DD
-
-### Agregado
-- Primer núcleo funcional: [lista corta].
-
-[0.1.0]: https://github.com/[usuario]/[repo]/releases/tag/v0.1.0
--->
+- Ícono propio para la pantalla de inicio del celular.
+- Menú de laptop y de celular.
+- Modo claro y oscuro, recordado en cada dispositivo.
+- Páginas vacías de Inicio, Dinero, Calendario y Proyectos.

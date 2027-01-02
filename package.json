@@ -1,8 +1,8 @@
 {
-  "name": "[nombre-del-repo]",
+  "name": "hilo",
   "version": "0.0.1",
   "private": true,
-  "description": "[Una línea: qué es]",
+  "description": "Panel personal de dinero, fechas y proyectos",
   "type": "module",
   "engines": {
     "node": ">=22.12"
@@ -15,12 +15,14 @@
     "format:check": "prettier --check .",
     "lint": "eslint ."
   },
-  "dependencies": {},
   "devDependencies": {
     "@eslint/js": "10.0.1",
     "eslint": "10.15.0",
     "globals": "17.14.0",
     "prettier": "3.10.1",
     "vite": "8.3.8"
+  },
+  "dependencies": {
+    "@fontsource-variable/onest": "6.0.2"
   }
 }

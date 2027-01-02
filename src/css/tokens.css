@@ -1,0 +1,81 @@
+/* Colores, letra y medidas de Hilo. Cambiar un valor aquí lo cambia en todo el panel. */
+:root {
+  color-scheme: light;
+
+  /* Texto */
+  --ink: #2a1c3d;
+  --ink-soft: #4f3f66;
+  --accent: #5b3496;
+
+  /* Relleno coral: botones principales y sección activa. --on-coral es el texto encima. */
+  --coral: #ff8f76;
+  --on-coral: #2a1c3d;
+
+  /* Fondo: un color base con una sola luz suave del mismo tono. */
+  --base: #e4daf3;
+  --light: rgba(255, 255, 255, 0.5);
+  --light-end: rgba(255, 255, 255, 0);
+
+  /* Vidrio en tres capas: 1 paneles, 2 piezas dentro de un panel, 3 lo que resalta. */
+  --glass-1: rgba(255, 255, 255, 0.5);
+  --glass-1-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.95), inset 0 0 0 1px rgba(255, 255, 255, 0.45),
+    0 24px 48px -16px rgba(91, 52, 120, 0.28);
+  --glass-2: rgba(255, 255, 255, 0.55);
+  --glass-2-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.6);
+  --glass-3: rgba(255, 255, 255, 0.85);
+  --glass-3-shadow: inset 0 1px 0 #ffffff, 0 8px 24px -8px rgba(91, 52, 120, 0.35);
+
+  --line: rgba(42, 28, 61, 0.14);
+  --edge: rgba(42, 28, 61, 0.2);
+
+  /* Dibujo del menú: el interior del sobre */
+  --drawing-inside: #2a1c3d;
+
+  /* Escala tipográfica */
+  --font: 'Onest Variable', system-ui, sans-serif;
+  --text-sm: 14px;
+  --text-md: 16px;
+  --text-lg: 20px;
+  --text-xl: 24px;
+  --text-2xl: 32px;
+  --text-3xl: 48px;
+  --text-4xl: 64px;
+
+  /* Cuadrícula de 8 puntos */
+  --space-1: 8px;
+  --space-2: 16px;
+  --space-3: 24px;
+  --space-4: 32px;
+
+  --radius-sm: 8px;
+  --radius-md: 16px;
+  --radius-lg: 24px;
+}
+
+[data-theme='dark'] {
+  color-scheme: dark;
+
+  --ink: #f3eef8;
+  --ink-soft: #d5cae3;
+  --accent: #d3b8ff;
+  --on-coral: #221a2e;
+
+  --base: #1c1427;
+  --light: rgba(150, 118, 205, 0.2);
+  --light-end: rgba(150, 118, 205, 0);
+
+  --glass-1: rgba(38, 27, 54, 0.58);
+  --glass-1-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.22), inset 0 0 0 1px rgba(255, 255, 255, 0.08),
+    0 24px 48px -16px rgba(0, 0, 0, 0.6);
+  --glass-2: rgba(255, 255, 255, 0.08);
+  --glass-2-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.08);
+  --glass-3: rgba(122, 96, 160, 0.62);
+  --glass-3-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.3), 0 8px 24px -8px rgba(0, 0, 0, 0.6);
+
+  --line: rgba(255, 255, 255, 0.14);
+  --edge: rgba(255, 255, 255, 0.24);
+
+  --drawing-inside: #221a2e;
+}

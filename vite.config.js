@@ -4,16 +4,7 @@ import { join, relative } from 'node:path';
 import { defineConfig, loadEnv } from 'vite';
 
 // Carpetas donde nunca hay páginas publicables.
-const SKIP_DIRS = new Set([
-  'node_modules',
-  'dist',
-  'src',
-  'public',
-  'supabase',
-  'docs',
-  'deploy',
-  'scripts',
-]);
+const SKIP_DIRS = new Set(['node_modules', 'dist', 'src', 'public', 'supabase', 'docs', 'scripts']);
 
 // Busca todos los .html del proyecto: una página nueva se publica sin tocar este archivo.
 function findPages(dir, root = dir) {
@@ -33,6 +24,19 @@ function findPages(dir, root = dir) {
   return pages;
 }
 
+// La página se dibuja cuando el menú ya está puesto. Se agrega al compilar porque Vite
+// quita blocking="render" si se escribe en el HTML.
+function waitForMenu() {
+  return {
+    name: 'wait-for-menu',
+    transformIndexHtml: {
+      order: 'post',
+      handler: (html) =>
+        html.replaceAll('<script type="module"', '<script type="module" blocking="render"'),
+    },
+  };
+}
+
 export default defineConfig(({ mode }) => {
   // BASE_PATH sale del .env local o del workflow de despliegue. Debe empezar y terminar en "/".
   const env = loadEnv(mode, process.cwd(), '');
@@ -42,6 +46,7 @@ export default defineConfig(({ mode }) => {
     base,
     // mpa: una página que no existe da 404, no una recarga sin fin del index.
     appType: 'mpa',
+    plugins: [waitForMenu()],
     build: {
       rollupOptions: { input: findPages(process.cwd()) },
     },
